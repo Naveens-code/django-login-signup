@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div>
+        <form method="post">
+            {% csrf_token %}
+            <input type="text" placeholder="enter your name" name="name">
+            <input type="number" placeholder="enter your number" name="phoneno">
+            <input type="email" placeholder="enter your email" name="email">
+            <input type="password" placeholder="enter your password" name="password">
+            <input type="password" placeholder="confirm password" name="confirm">
+            <a href="{%url 'login' %}"><button type="button">cancel</button></a>
+            <button type="submit">sign-up</button>
+        
+    
+        </form>
+    </div>
+</body>
+</html>

@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+     <div>
+        <h1>LOGIN</h1>
+        <!-- <h2>Request method: {{ request.method }}</h2> -->
+        <form method="post"  >
+            {% csrf_token %}
+            <input type="number" placeholder="enter your number" name="phonenumber">
+            <input type="password" placeholder="enter your password" name="password">
+            <input type="submit" value="login">
+        </form>
+        <a href="{% url 'verify' %}">forget password?</a>
+        <p>Are you a new user?</p><a href="{%url 'signup' %}">sign-up</a>
+     </div>
+</body>
+</html>
